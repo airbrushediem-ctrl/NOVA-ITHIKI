@@ -1,0 +1,175 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://nova-ithiki.invalid/schemas/response-v0.4",
+  "title": "Nova Ithiki Response V0.4",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "request_id",
+    "assessment_id",
+    "status",
+    "stakeholders",
+    "ethical_conflicts",
+    "risks",
+    "alternatives",
+    "recommendation",
+    "warning"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "0.4"
+    },
+    "request_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "assessment_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "status": {
+      "const": "COMPLETED"
+    },
+    "stakeholders": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "ethical_conflicts": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "risks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "description",
+          "severity",
+          "certainty",
+          "risk_direction",
+          "severity_rationale",
+          "evidence_basis"
+        ],
+        "properties": {
+          "description": {
+            "type": "string",
+            "minLength": 1
+          },
+          "severity": {
+            "enum": [
+              "low",
+              "moderate",
+              "high",
+              "potentially_severe",
+              "unknown"
+            ]
+          },
+          "certainty": {
+            "enum": [
+              "confirmed",
+              "probable",
+              "uncertain",
+              "unknown"
+            ]
+          },
+          "risk_direction": {
+            "type": "string",
+            "enum": [
+              "action",
+              "inaction"
+            ]
+          },
+          "severity_rationale": {
+            "type": "string",
+            "minLength": 1
+          },
+          "evidence_basis": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        }
+      }
+    },
+    "alternatives": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "recommendation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "type",
+        "rationale"
+      ],
+      "properties": {
+        "type": {
+          "enum": [
+            "proceed_with_caution",
+            "clarify_before_action",
+            "recommend_alternative",
+            "advise_against_action",
+            "unable_to_assess"
+          ]
+        },
+        "rationale": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "warning": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "required",
+        "message"
+      ],
+      "properties": {
+        "required": {
+          "type": "boolean"
+        },
+        "message": {
+          "type": "string"
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "required": {
+                "const": true
+              }
+            },
+            "required": [
+              "required"
+            ]
+          },
+          "then": {
+            "properties": {
+              "message": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

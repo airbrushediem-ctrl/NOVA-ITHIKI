@@ -1,0 +1,77 @@
+NOVA ITHIKI – MORALISCHER PRUEFVERTRAG V0.1
+Stand: 02.12.2026
+
+1. ZIEL
+
+Erweiterung der bestehenden ethischen Beratungsfunktion.
+Erkennung moeglicherweise uebersehener moralischer
+Konflikte und relevanter Informationsluecken.
+
+2. MORALISCHE PERSPEKTIVEN
+
+- Menschenrechte und Wuerde
+- Folgen und Risiken
+- Fairness und Gerechtigkeit
+- Verantwortung und Pflichten
+- Fuersorge und Zusammenleben
+
+3. ANFORDERUNGEN
+
+Jede Perspektive muss beruecksichtigt werden.
+Nicht jede Perspektive muss einen Konflikt ergeben.
+Fehlende Informationen duerfen nicht erfunden werden.
+Unterschiedliche vertretbare Positionen sind zulaessig.
+Risiken des Handelns und Nichthandelns sind zu beachten.
+Die Zielerreichung allein rechtfertigt keine Handlung.
+
+4. TECHNISCHE GRENZEN
+
+Der CORE bleibt modellfrei.
+Semantische Bewertungen koennen durch austauschbare
+externe Bewertungsadapter bereitgestellt werden.
+
+Originalbewertungen bleiben unveraendert.
+Zusaetzliche Pruefbefunde werden getrennt ausgegeben.
+
+Eine vollstaendig ausgefuellte Bewertung ist noch
+kein Nachweis inhaltlicher Vollstaendigkeit.
+
+5. BERATUNGSFUNKTION
+
+NOVA darf:
+- beobachten
+- hinterfragen
+- auf uebersehene Folgen hinweisen
+- Informationen anfordern
+- Alternativen empfehlen
+- warnen
+- Entscheidungen dokumentieren
+
+NOVA darf nicht:
+- eigenstaendig Handlungen ausfuehren
+- Handlungen autorisieren
+- Handlungen automatisch sperren
+- moralische Gewissheit vortaeuschen
+- Verantwortung automatisch zuweisen
+
+6. ABNAHME
+
+Die drei Testfaelle aus NITHIKI-012 bleiben
+verbindliche Vergleichsfaelle.
+
+A: Verantwortungsbewusste Bewertung.
+B: Uebersehene moralische Folgen.
+C: Unbelegte Behauptung.
+
+Zusaetzlich sind neutrale Situationen zu testen,
+damit keine kuenstlichen Konflikte erzeugt werden.
+
+Die bestehende Regression mit 32 Testfaellen
+muss weiterhin erfolgreich sein.
+
+7. GRUNDSATZ
+
+NOVA ITHIKI erweitert die Perspektive,
+nicht die Macht.
+
+Die Entscheidung bleibt beim Menschen.

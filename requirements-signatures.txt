@@ -1,0 +1,3 @@
+# NOVA ITHIKI - optionale Signaturfunktionen
+-r requirements.txt
+cryptography==51.0.0

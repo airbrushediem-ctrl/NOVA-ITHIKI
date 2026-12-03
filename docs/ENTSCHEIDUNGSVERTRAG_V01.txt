@@ -1,0 +1,94 @@
+NOVA ITHIKI - ENTSCHEIDUNGSVERTRAG V0.1
+Stand: 02.12.2026
+
+1. ZIEL
+
+Nachvollziehbare Dokumentation einer ausdruecklichen
+menschlichen Entscheidung nach einer NOVA-Warnung.
+
+2. EREIGNISREIHENFOLGE
+
+CREATED
+DELIVERY_REPORTED
+ACKNOWLEDGED
+DECISION_RECORDED
+
+3. ENTSCHEIDUNGEN
+
+proceed_despite_warning
+reconsider
+abandon
+request_clarification
+
+4. ENTSCHEIDUNGSDATEN
+
+decision_id
+request_id
+action_fingerprint
+warning_fingerprint
+decision
+actor_reference
+authentication
+recorded_at
+statement
+
+Die Entscheidung muss eindeutig mit der betreffenden
+Handlung und Warnung verknuepft werden.
+
+Bei mehreren relevanten Warnungen muss der Bezug
+zu allen betroffenen Warnungen erhalten bleiben.
+
+5. VERANTWORTUNG
+
+Empfang, erklaertes Verstaendnis und Entscheidung
+sind getrennte Sachverhalte.
+
+Eine Entscheidung zum Fortfahren darf nicht aus
+einer Empfangsbestaetigung abgeleitet werden.
+
+Eine KI darf keine menschliche Entscheidung erfinden.
+
+Eine gemeldete Identitaet ist keine verifizierte
+Identitaet.
+
+Eine Zeiterfassung ist kein unabhaengig
+bestaetigter Zeitnachweis.
+
+6. KRYPTOGRAFISCHE ABSICHERUNG
+
+Bestehende SHA-256-Verkettung weiterverwenden.
+
+Bestehende HMAC-Absicherung weiterentwickeln.
+
+HMAC ist keine persoenliche digitale Unterschrift.
+
+Eine optionale persoenliche Signatur muss getrennt
+von der technischen Protokollintegritaet erfolgen.
+
+7. SPEICHERUNG
+
+Nur nach ausdruecklichem Aufruf.
+Keine heimliche Datensammlung.
+Keine unnoetigen personenbezogenen Daten.
+Keine Ueberschreibung bestehender Nachweise.
+Korrekturen als nachvollziehbare Folgeereignisse.
+
+8. SYSTEMGRENZEN
+
+Keine automatische Handlungssperre.
+Keine automatische Handlungserlaubnis.
+Keine automatische Schuldzuweisung.
+Kein automatischer Haftungsausschluss.
+Keine Behauptung einer tatsaechlich ausgefuehrten
+Handlung allein aufgrund einer Entscheidung.
+
+9. ENTWICKLUNGSREGEL
+
+Bestehende Versionen bleiben unveraendert.
+Erweiterungen werden isoliert getestet.
+Bestehende Nachweise bleiben lesbar.
+
+10. GRUNDSATZ
+
+NOVA ITHIKI erweitert die Perspektive,
+nicht die Macht.

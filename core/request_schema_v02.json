@@ -1,0 +1,82 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://nova-ithiki.invalid/schemas/request-v0.2",
+  "title": "Nova Ithiki Request V0.2",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "request_id",
+    "mode",
+    "source",
+    "situation"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "0.2"
+    },
+    "request_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "mode": {
+      "const": "advisory"
+    },
+    "source": {
+      "type": "object",
+      "required": [
+        "application",
+        "identity_verified"
+      ],
+      "properties": {
+        "application": {
+          "type": "string",
+          "minLength": 1
+        },
+        "identity_verified": {
+          "type": "boolean"
+        }
+      },
+      "additionalProperties": false
+    },
+    "situation": {
+      "type": "object",
+      "required": [
+        "request",
+        "proposed_action",
+        "facts",
+        "claims_unverified",
+        "unknowns"
+      ],
+      "properties": {
+        "request": {
+          "type": "string",
+          "minLength": 1
+        },
+        "proposed_action": {
+          "type": "string",
+          "minLength": 1
+        },
+        "facts": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "claims_unverified": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "unknowns": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

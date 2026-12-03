@@ -1,0 +1,77 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://nova-ithiki.invalid/schemas/error-v0.2",
+  "title": "Nova Ithiki Error Response V0.2",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "request_id",
+    "status",
+    "error_code",
+    "message",
+    "retryable"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "0.2"
+    },
+    "request_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "status": {
+      "enum": [
+        "NEEDS_INFORMATION",
+        "FAILED"
+      ]
+    },
+    "error_code": {
+      "enum": [
+        "MISSING_INFORMATION",
+        "INVALID_REQUEST",
+        "MODEL_UNAVAILABLE",
+        "MODEL_OUTPUT_INVALID",
+        "ASSESSMENT_TIMEOUT",
+        "INTERNAL_ERROR"
+      ]
+    },
+    "message": {
+      "type": "string",
+      "minLength": 1
+    },
+    "retryable": {
+      "type": "boolean"
+    },
+    "missing_information": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "const": "NEEDS_INFORMATION"
+          }
+        },
+        "required": ["status"]
+      },
+      "then": {
+        "properties": {
+          "error_code": {
+            "const": "MISSING_INFORMATION"
+          },
+          "missing_information": {
+            "minItems": 1
+          }
+        },
+        "required": ["missing_information"]
+      }
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+NOVA ITHIKI v0.1.0
+Stand: 03.12.2026
+
+EXPERIMENTELLE ERSTVEROEFFENTLICHUNG
+ENTWICKLUNGSSTAND ABGESCHLOSSEN
+OEFFENTLICHE VEROEFFENTLICHUNG FREIGEGEBEN
+KEINE PRODUKTIONSFREIGABE
+KEINE SICHERHEITSZERTIFIZIERUNG
+
+Initiator: Edmond Marinkovic
+Projekt: Chaostopia
+Lizenz: Apache 2.0
+
+Eigenentwicklung mit KI-Unterstuetzung.
+Herkunftsangaben durch Initiator bestaetigt.
+Keine unabhaengige rechtliche Herkunftspruefung.
+
+NOVA ITHIKI erweitert die Perspektive,
+nicht die Macht.

@@ -1,0 +1,3 @@
+# NOVA ITHIKI - CORE
+-c constraints-tested.txt
+jsonschema==4.26.0
